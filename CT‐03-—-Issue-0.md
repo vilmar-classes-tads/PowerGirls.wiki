@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-03</p>
+<p><strong>ID:</strong> CT-03</p>
 <p><strong>Título:</strong> Impedir o cadastro de usuários com CPF ou e-mail duplicados.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
