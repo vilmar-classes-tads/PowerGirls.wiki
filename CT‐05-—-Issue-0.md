@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-05</p>
+<p><strong>ID:</strong> CT-05</p>
 <p><strong>Título:</strong> Armazenamento seguro e validação de senhas dos usuários.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
