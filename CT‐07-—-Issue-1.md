@@ -1,4 +1,4 @@
-<!-- obsidian --><p>ID:** CT-07</p>
+<p>ID:** CT-07</p>
 <p><strong>Título:</strong> Verificação do cadastro, listagem e edição de editais.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
