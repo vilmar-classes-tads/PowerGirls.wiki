@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-23</p>
+<p><strong>ID:</strong> CT-23</p>
 <p><strong>Título:</strong> Adicionar planos de trabalho e validar o limite máximo permitido por projeto.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
