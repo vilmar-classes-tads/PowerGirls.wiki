@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-08</p>
+<p><strong>ID:</strong> CT-08</p>
 <p><strong>Título:</strong> Validação dos períodos de submissão e avaliação de editais.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
