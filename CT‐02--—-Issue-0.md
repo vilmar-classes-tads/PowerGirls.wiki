@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-02</p>
+<p><strong>ID:</strong> CT-02</p>
 <p><strong>Título:</strong> Validação de campos obrigatórios e informações inválidas.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
