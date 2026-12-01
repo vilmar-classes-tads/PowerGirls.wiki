@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-01</p>
+<p><strong>ID:</strong> CT-01</p>
 <p><strong>Título:</strong> Cadastro de usuário com informações válidas.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
