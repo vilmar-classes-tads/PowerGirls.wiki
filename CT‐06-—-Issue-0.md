@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-06</p>
+<p><strong>ID:</strong> CT-06</p>
 <p><strong>Título:</strong> Verificação do comportamento da rota de cadastro diante de solicitações válidas e inválidas.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
