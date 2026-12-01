@@ -1,4 +1,4 @@
-Welcome to the PowerGirls wiki!
+Seja bem-vindo(a) à PowerGirls wiki!
 
 Links para os Casos de teste:
 
