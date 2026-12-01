@@ -1,4 +1,4 @@
-<!-- obsidian --><p><strong>ID:</strong> CT-04</p>
+<p><strong>ID:</strong> CT-04</p>
 <p><strong>Título:</strong> Atribuição automática de perfis de acordo com a categoria do servidor.</p>
 <p><strong>Pré-condições:</strong></p>
 <ul>
